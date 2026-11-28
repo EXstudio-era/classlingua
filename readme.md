@@ -1,8 +1,9 @@
+[Code_Generated_Image.jpg]
 # ClassLingua — Classroom Language Learning Platform
 
 **ClassLingua** by **EXstudio** is a mobile-first EdTech web application built for school classes, language teachers, and private tutors. Unlike generic language apps with fixed curricula, ClassLingua lets any teacher upload their exact classroom vocabulary and grammar curriculum in seconds—and syncs it instantly to every student's smartphone with personal progress tracking.
 
-**[Launch Live Demo](https://www.google.com/search?q=https://exstudio-era.github.io/classlingua/)**
+**[Launch Live Demo](https://exstudio-era.github.io/classlingua/)**
 
 > **Quick Demo Access:** Class Login `5А` · Password `1234` (or click the one-tap demo button on the login screen)
 
