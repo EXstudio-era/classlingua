@@ -1,4 +1,4 @@
-[Code_Generated_Image.jpg]
+<img src="Code_Generated_Image.jpg" alt="ClassLingua" width="100%">
 # ClassLingua — Classroom Language Learning Platform
 
 **ClassLingua** by **EXstudio** is a mobile-first EdTech web application built for school classes, language teachers, and private tutors. Unlike generic language apps with fixed curricula, ClassLingua lets any teacher upload their exact classroom vocabulary and grammar curriculum in seconds—and syncs it instantly to every student's smartphone with personal progress tracking.
