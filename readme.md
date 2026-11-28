@@ -56,4 +56,12 @@ Each classroom topic is broken into 6 standalone, repeatable sub-lessons (or pla
 
 ---
 
-Created by **EXstudio** · [Live App](https://www.google.com/search?q=https://exstudio-era.github.io/classlingua/)
+[Live App](https://exstudio-era.github.io/classlingua/)
+
+## Contact & Partnerships
+
+Interested in piloting ClassLingua at your school, collaborating, or discussing investment opportunities?
+
+- **Email:** [mypsyhoua@gmail.com](mailto:mypsyhoua@gmail.com)
+- **Telegram:** [@Animahelper](https://t.me/Animahelper)
+- **Live Demo:** [https://exstudio-era.github.io/classlingua/](https://exstudio-era.github.io/classlingua/)
